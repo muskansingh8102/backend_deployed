@@ -13,7 +13,7 @@ const navigate=useNavigate()
 
   const handleSignup=async()=>{
     try {
-      const res=await axios.post("http://localhost:4002/api/user/signup",{
+      const res=await axios.post("https://backend-deployed-iacv.onrender.com/api/user/signup",{
         username,
         email,
         password

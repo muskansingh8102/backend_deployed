@@ -15,7 +15,7 @@ const navigate=useNavigate()
 
   const handleLogin=async()=>{
     try {
-      const res=await axios.post("http://localhost:4002/api/user/login",{
+      const res=await axios.post("https://backend-deployed-iacv.onrender.com/api/user/login",{
        
         email,
         password
